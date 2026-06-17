@@ -1,0 +1,20 @@
+repositories:
+  vla_base:
+    type: git
+    url: git@github.com:tuo-org/vla_base.git
+    version: main
+
+  navila_ros2_bridge:
+    type: git
+    url: git@github.com:tuo-org/navila_ros2_bridge.git
+    version: main
+
+  uni_navid:
+    type: git
+    url: git@github.com:tuo-org/uni_navid.git
+    version: main
+
+  husky_navigation:
+    type: git
+    url: git@github.com:tuo-org/husky_navigation.git
+    version: main

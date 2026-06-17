@@ -1,0 +1,23 @@
+# Workspace ROS2 popolato da vcstool
+src/*
+!src/.gitkeep
+
+# Build ROS2
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Dataset e risultati
+offline_VLA_tests/
+husky_detection_test_1/
+
+# Configuration
+bridge_config.yaml
+fakeme.md
